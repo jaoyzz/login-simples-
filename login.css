@@ -1,0 +1,79 @@
+/* ===== Corpo ===== */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1506e6, #4e73df);
+  margin: 0;
+}
+
+/* ===== Container do formulário ===== */
+/* Container do formulário */
+.container {
+  background-color: white;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Título centralizado */
+.titulo {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4e73df;
+}
+
+/* Formulário alinhado à esquerda */
+form {
+  text-align: left; /* agora inputs e labels ficam à esquerda */
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Inputs */
+input {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  outline: none;
+   
+   
+  border-color: #4e73df;
+  box-shadow: 0 0 5px rgba(78,115,223,0.5);
+}
+
+/* Botão centr
+alizado */
+button {
+  display: block;
+  width: 80%;
+  margin: 15px auto 0 auto; /* topo 15px, laterais automáticas, inferior 0 */
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4e73df;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+button:hover {
+  background-color: #2e59d9;
+}
